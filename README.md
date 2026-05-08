@@ -1,4 +1,4 @@
-# Messaging Application for Boot Camp Candidates
+### Messaging Application for Boot Camp Candidates
 
 This project is a messaging application developed during the GlobalSoft Boot Camp. The application allows new candidates to register, log in, and communicate with other users through private conversations and group chats.
 
